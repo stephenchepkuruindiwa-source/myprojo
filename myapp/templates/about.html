@@ -1,0 +1,25 @@
+
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>About us</title>
+</head>
+<body>
+<a href="{% url 'about' %}">About</a>
+<a href="{% url 'contact' %}">Contact us</a>
+<a href="{% url 'myhome' %}">Home</a>
+<a href="{% url 'services' %}">services</a>
+<a href="{% url 'gallery' %}">Gallery</a>
+<h2>This is about us page</h2>
+
+<img src="{% static 'images/image2.jpg' %}" alt=""height="300"width="350">
+
+<p>We as developers we improvice innovation and improve websites from their original once to moderns.</p>
+
+</body>
+</html>
